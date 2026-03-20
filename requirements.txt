@@ -32,3 +32,8 @@ requests>=2.31.0
 # ── KHÔNG CẦN (đã bỏ) ─────────────────────
 # clip / open-clip-torch  → thay bằng Groq Vision API
 # torch / torchvision     → không dùng CLIP local nữa
+
+python-docx>=1.1.0
+reportlab>=4.0.0
+
+
